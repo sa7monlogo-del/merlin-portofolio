@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Portofolio Kelompok IV</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="stylesheet" href="https://unpkg.com/leaflet/dist/leaflet.css" />
+</head>
+<body>
+  <header>
+    <h1>Portofolio Kelompok IV</h1>
+    <nav>
+      <ul>
+        <li><a href="#anggota">Anggota</a></li>
+        <li><a href="#wisata">Dashboard Wisata</a></li>
+        <li><a href="#budaya">Infografis Budaya</a></li>
+        <li><a href="#kontak">Kontak</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <section id="anggota">
+    <h2>Anggota Kelompok</h2>
+    <div class="card-container" id="anggota-container"></div>
+  </section>
+
+  <section id="wisata">
+    <h2>Dashboard Wisata</h2>
+    <div class="card-container" id="wisata-container"></div>
+    <div class="gallery">
+      <div class="gallery-item">
+        <img src="Pantai-Napae-berpasir-putih-yang-indah.jpg" alt="Pantai Napae" />
+        <p><strong>Pantai Napae</strong><br>Pasir putih dan angin Samudra Hindia</p>
+      </div>
+      <div class="gallery-item">
+        <img src="Bukit-Lede-Pemulu-By-Exploresaburaijua-w768.JPG" alt="Bukit Lede" />
+        <p><strong>Bukit Lede</strong><br>Pemandangan epik dari titik tertinggi Sabu</p>
+      </div>
+      <div class="gallery-item">
+        <img src="kampung adat.jpg" alt="Kampung Adat Namata" />
+        <p><strong>Kampung Adat Namata</strong><br>Warisan megalitik dan ritual leluhur</p>
+      </div>
+    </div>
+    <div id="map"></div>
+  </section>
+
+  <section id="budaya">
+    <h2>Infografis Budaya</h2>
+    <div class="card-container" id="budaya-container"></div>
+    <div class="gallery">
+      <div class="gallery-item">
+        <img src="tari hegi.jpg" alt="Tari Hegi" />
+        <p><strong>Tari Hegi</strong><br>Tarian sakral penuh makna kehidupan</p>
+      </div>
+      <div class="gallery-item">
+        <img src="tenun ikat.jpg" alt="Tenun Ikat" />
+        <p><strong>Tenun Ikat</strong><br>Motif tradisional dan pewarna alami</p>
+      </div>
+      <div class="gallery-item">
+        <img src="baju-adat-sabu-raijua-2_1597392687.jpg" alt="Pakaian Adat" />
+        <p><strong>Pakaian Adat</strong><br>Simbol kesucian dan warisan budaya</p>
+      </div>
+    </div>
+    <div class="timeline">
+      <div class="event"><strong>Februari:</strong> Festival Tenun Tradisional</div>
+      <div class="event"><strong>Juni:</strong> Upacara Adat Hae Hawu</div>
+      <div class="event"><strong>Oktober:</strong> Pesta Laut dan Syukur Panen</div>
+    </div>
+  </section>
+
+  <section id="kontak">
+    <h2>Kontak Kami</h2>
+    <form id="contact-form">
+      <input type="text" placeholder="Nama" required />
+      <input type="email" placeholder="Email" required />
+      <textarea placeholder="Pesan" required></textarea>
+      <button type="submit">Kirim</button>
+    </form>
+  </section>
+
+  <footer>
+    <p>&copy; 2025 Kelompok Hebat. Dibuat dengan ❤️</p>
+  </footer>
+
+  <script src="https://unpkg.com/leaflet/dist/leaflet.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
